@@ -1,0 +1,8 @@
+[package]
+name = "oxu"
+version = "0.1.0"
+edition = "2024"
+author = "Dan7h3x"
+
+[dependencies]
+anyhow = "1.0.104"

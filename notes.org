@@ -1,0 +1,29 @@
+#+title: Notes during development of _*oxu*_
+#+author: Dan7h3x
+#+startup: overview
+
+
+* The Goal
+  I want to develop a =vim= based pdf-reader that manages pdf files as viusal
+  text files. The goal is =vim motions=, =tabs and buffers= like pdf reading,
+  =yanking smart=, and =links hinting=.
+
+* Used Packages
+The list below will contains each package and why.
+
+** [[https://lib.rs/crates/anyhow][anyhow]]
+    This library provides =anyhow::Error=, a trait object based error type for easy
+    idiomatic error handling in Rust applications.
+
+    #+begin_src rust
+      use anyhow::Result;
+
+      fn get_cluster_info() -> Result<ClusterMap> {
+          let config = std::fs::read_to_string("cluster.json")?;
+          let map: ClusterMap = serde_json::from_str(&config)?;
+          Ok(map)
+      }
+    #+end_src
+
+
+
